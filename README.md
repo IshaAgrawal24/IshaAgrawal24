@@ -1,7 +1,6 @@
 ## Hi there 👋 I'm Isha
 
-<!## 👩‍💻 Who am I
-I’m a software developer with a strong focus on building scalable and user-friendly web applications. I enjoy working with modern frontend technologies and creating clean, maintainable code.  
+<!## 👩‍💻 I’m a software developer with a strong focus on building scalable and user-friendly web applications. I enjoy working with modern frontend technologies and creating clean, maintainable code.  
 Currently exploring ways to grow both technically and professionally while taking on impactful projects.
 
 ---
